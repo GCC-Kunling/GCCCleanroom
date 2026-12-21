@@ -1,0 +1,270 @@
+# Modular Cleanroom Page Architecture and Landing-Page Requirements
+
+**Version:** 1.0  
+**Date:** 2026-12-21  
+**Status:** Approved planning baseline; validate live URLs and existing page content before implementation.
+
+## 1. Purpose and positioning
+
+The **Modular Cleanroom** page is a first-level commercial category page and the main entry point for GCC Cleanroom's modular cleanroom offering.
+
+Its role is to explain the overall system, help visitors identify the relevant configuration, and route them to a specific product or project landing page. It must not become a long technical article or repeat all the content of its child pages.
+
+Core positioning:
+- Modular cleanroom systems designed around project requirements.
+- Modular components and configurable enclosure systems.
+- GCC's verified design, manufacturing, engineering coordination and installation scope.
+- Project-specific integration of filtration, HVAC, electrical and other relevant systems.
+
+Do not imply that every project includes every service. State delivery scope according to the actual project and GCC's verified capabilities.
+
+## 2. Taxonomy: distinguish the four concepts correctly
+
+These terms describe different dimensions and must not be presented as four mutually exclusive product types.
+
+| Term | Dimension | Meaning | Main page responsibility |
+|---|---|---|---|
+| Modular Cleanroom | System/product family | The overall modular cleanroom system and product category | Parent overview and navigation |
+| Prefabricated Cleanroom | Manufacturing and delivery method | Factory-prefabricated components transported and assembled/integrated on site | Explain prefabrication, logistics and assembly |
+| Softwall Cleanroom | Enclosure construction | Flexible enclosure, such as suitable PVC curtains or flexible panels, with supporting frame | Explain flexible enclosure design and use |
+| Hardwall Cleanroom | Enclosure construction | Rigid enclosure using cleanroom wall panels, frames, doors and related components | Explain rigid enclosure design and use |
+| Cleanroom Booth | Application/configuration | A localized or standalone controlled clean area; it may use softwall or hardwall construction | Explain localized clean-space use cases and configurations |
+| Modular Cleanroom Components | Component supply | Individual components and subsystems used in modular cleanroom projects | Explain component range and project integration |
+
+A prefabricated cleanroom can be hardwall or softwall. A cleanroom booth can also use a softwall or hardwall configuration. Avoid diagrams or copy that falsely make these categories mutually exclusive.
+
+## 3. Approved child-page structure
+
+| Page | Recommended URL | Primary intent |
+|---|---|---|
+| Prefabricated Cleanrooms | /modular-cleanroom/prefabricated-cleanrooms/ | Factory prefabrication and on-site assembly |
+| Softwall Cleanrooms | /modular-cleanroom/softwall-cleanrooms/ | Flexible enclosure cleanrooms |
+| Hardwall Cleanrooms | /modular-cleanroom/hardwall-cleanrooms/ | Rigid-panel enclosure cleanrooms |
+| Cleanroom Booths | Preserve and verify the existing live URL; current candidate: /modular-cleanroom/clean-booth/ | Localized clean environment |
+| Modular Cleanroom Components | Preserve and verify the existing live URL; current candidate: /modular-cleanroom/modular-cleanroom-components/ | Components and supporting systems |
+
+The URLs above are planning references, not authorization to change existing URLs. Before implementation, inspect the live URL, WordPress permalink, redirects, canonical, sitemap and GSC history. Preserve established URLs unless a documented migration decision approves a change.
+
+## 4. Parent landing page requirements: /modular-cleanroom/
+
+### Search and conversion intent
+The parent page should target the broad intent of visitors looking for modular cleanroom systems, suppliers, manufacturers, design options or project solutions. It should help them understand GCC's offering and choose a relevant child page.
+
+### Suggested SEO
+- H1: Modular Cleanroom Systems
+- Title: Modular Cleanroom Systems & Manufacturer | GCC Cleanroom
+- Primary topic: Modular Cleanroom
+- Supporting topics: Modular Cleanroom Systems, Modular Cleanroom Manufacturer, Modular Cleanroom Design, Modular Cleanroom Installation.
+- Write a unique meta description that accurately summarizes GCC's modular systems and project scope. Do not stuff every child-page keyword into it.
+
+### Required content modules
+1. **Hero:** concise definition, GCC's offering, relevant project image and a clear Get a Quote CTA.
+2. **What Is a Modular Cleanroom:** explain the system concept, modular construction and project-specific configuration.
+3. **Explore Modular Cleanroom Types and Solutions:** provide distinct cards/links for Prefabricated Cleanrooms, Softwall Cleanrooms, Hardwall Cleanrooms, Cleanroom Booths and Modular Cleanroom Components. Each card must summarize its own intent rather than repeat generic copy.
+4. **System Components:** overview of wall panels, ceiling systems, doors/windows, frames, FFU/HEPA and other applicable components. Link component details to the relevant child page.
+5. **Design and Configuration:** explain how layout, dimensions, cleanliness targets, airflow, filtration, materials, access and building interfaces are considered. Avoid unsupported universal specifications.
+6. **Manufacturing and Project Delivery:** summarize the actual scope GCC can provide, such as design coordination, component manufacturing/procurement, prefabrication, installation and system integration. Distinguish in-house work from coordinated or project-dependent work.
+7. **Applications:** show relevant industries and project types, with links to suitable solution pages where available. Do not imply every configuration is suitable for every industry.
+8. **Why GCC:** use verifiable company, factory, engineering and project evidence. Avoid generic superlatives.
+9. **FAQ:** answer broad modular-system questions only; link detailed construction-type questions to child pages.
+10. **Get a Modular Cleanroom Quote:** explain what information helps prepare a proposal and provide the enquiry route.
+
+### Parent-page exclusions
+- Do not turn the page into a full technical guide to softwall, hardwall or prefabrication.
+- Do not make Cleanroom Booth the only or dominant example of modular cleanroom.
+- Do not duplicate the full component catalogue.
+- Do not claim a fixed ISO class, installation duration, energy saving or performance outcome without project-specific evidence.
+
+## 5. Child-page specification: Prefabricated Cleanrooms
+
+### Page role
+A commercial page about the **factory-prefabrication and project-delivery method**, not a separate enclosure type that competes with softwall and hardwall.
+
+### Suggested SEO
+- H1: Prefabricated Cleanrooms
+- Title: Prefabricated Cleanroom Manufacturer & Systems | GCC
+- Primary topic: Prefabricated Cleanrooms
+- Supporting topics: Prefabricated Cleanroom Manufacturer, Prefabricated Cleanroom Systems, Prefab Cleanroom, Prefabricated Modular Cleanroom.
+
+### Required content
+1. Hero: explain factory-prefabricated components and project-specific on-site assembly.
+2. Definition and scope: clarify what is prefabricated and what is completed or connected on site. Never imply the entire cleanroom is necessarily factory-built as a finished room.
+3. Prefabricated systems: wall panels, frames, ceiling systems, doors/windows and other verified components.
+4. Material and configuration options: panel core, thickness, finish, joint details and floor interfaces only where supported by GCC product data.
+5. Factory process: drawings/review, fabrication, inspection, packing and dispatch, but describe only processes GCC actually performs.
+6. Site process: delivery, assembly, sealing, service coordination, system integration and testing/commissioning where included in contract scope.
+7. Building and MEP interfaces: HVAC, FFU/HEPA, electrical, lighting, fire and existing-building interfaces; state coordination boundaries clearly.
+8. Applications and project suitability: explain where prefabrication may be useful and what site conditions must be checked.
+9. Customization and quotation inputs: dimensions, layout, cleanliness requirements, materials, services, location, schedule and scope.
+10. FAQ and Get a Quote.
+
+### Distinctive proof
+Use real factory fabrication, panel details, packing/transport and installation images where available. Label AI-generated conceptual illustrations as illustrative. Do not use a generic finished-room image as the only evidence of prefabrication capability.
+
+### Exclusions
+Do not repeat full softwall/hardwall product descriptions. Explain that prefabrication can be applied to different enclosure configurations and link to those pages.
+
+## 6. Child-page specification: Softwall Cleanrooms
+
+### Page role
+A commercial page about cleanrooms using **flexible enclosure construction**.
+
+### Suggested SEO
+- H1: Softwall Cleanrooms
+- Title: Softwall Cleanroom Systems & Manufacturer | GCC
+- Primary topic: Softwall Cleanroom
+- Supporting topics: Softwall Cleanroom Systems, Softwall Cleanroom Manufacturer, Flexible Cleanroom Enclosure.
+
+### Required content
+1. Hero: define the flexible enclosure proposition and intended use.
+2. Construction: suitable flexible curtains/films, frame and supporting structure; identify actual materials offered by GCC.
+3. Air filtration: FFU/HEPA arrangement and airflow concept, with no unsupported performance guarantee.
+4. Layout and access: openings, entrances, work zones and interfaces with the surrounding room.
+5. Configuration options: dimensions, frame, curtain material, filtration, lighting and accessories where available.
+6. Applications: localized production, process protection or other verified use cases; explain limitations and suitability checks.
+7. Installation and maintenance: assembly, cleaning/replacement considerations and project-specific service scope.
+8. Softwall vs hardwall: concise comparison based on enclosure construction, flexibility, sealing and application; avoid universal claims that one is always better.
+9. FAQ and Get a Quote.
+
+### Required evidence
+Show actual curtain/frame connections, FFU arrangement, entrance/access details and a complete installation if available. Clearly label conceptual images.
+
+### Exclusions
+Do not describe rigid sandwich-panel construction as the defining softwall solution. Do not claim a cleanliness class without a defined design and verified test basis.
+
+## 7. Child-page specification: Hardwall Cleanrooms
+
+### Page role
+A commercial page about cleanrooms using **rigid enclosure construction**.
+
+### Suggested SEO
+- H1: Hardwall Cleanrooms
+- Title: Hardwall Cleanroom Systems & Manufacturer | GCC
+- Primary topic: Hardwall Cleanroom
+- Supporting topics: Hardwall Cleanroom Systems, Hardwall Modular Cleanroom, Rigid Cleanroom Enclosure.
+
+### Required content
+1. Hero: explain the rigid enclosure proposition and project applications.
+2. Wall construction: actual panel types, core options, thicknesses, finishes and connection details supported by product data.
+3. Framework and joints: profiles, structural support, sealing and coving where offered.
+4. Doors and windows: available cleanroom doors, observation windows and transfer solutions; distinguish optional configurations.
+5. Ceiling and filtration: ceiling grid, FFU/HEPA and return-air concepts where relevant.
+6. HVAC and building interfaces: explain coordination requirements and scope boundaries.
+7. Design customization: dimensions, layout, panel specifications, access, services and project interfaces.
+8. Applications: suitable facility types and project conditions, without asserting universal suitability.
+9. Hardwall vs softwall: compare construction and operational considerations, not unsupported performance claims.
+10. FAQ and Get a Quote.
+
+### Required evidence
+Use real panel cross-sections, joint details, doors/windows, ceiling details and completed installation photographs where available.
+
+### Exclusions
+Do not repeat the prefabrication process as the page's main subject. Hardwall systems may be prefabricated, but that belongs to the separate prefabrication intent.
+
+## 8. Child-page specification: Cleanroom Booths
+
+### Page role
+A page about a **localized or standalone clean environment**, rather than a mutually exclusive wall-construction category. A booth may use flexible or rigid enclosure elements depending on the actual design.
+
+### URL rule
+Keep the existing live URL if it has history or links. Verify the actual canonical URL before changing the page or navigation.
+
+### Suggested SEO
+- H1: Cleanroom Booths
+- Title: Modular Cleanroom Booths for Controlled Environments | GCC
+- Primary topic: Cleanroom Booth
+- Supporting topics: Modular Cleanroom Booth, Clean Booth, Cleanroom Booth Manufacturer.
+
+### Required content
+1. Hero: explain localized clean-space purpose and typical deployment.
+2. Booth concept: distinguish a booth from a full-room cleanroom project.
+3. Construction options: show only the softwall/hardwall booth configurations GCC actually supplies.
+4. Filtration and airflow: FFU/HEPA configuration, air supply and return concept, subject to project design.
+5. Structure and accessories: frame, enclosure, access, lighting and other available options.
+6. Applications: specific processes or work areas where a localized clean zone is appropriate.
+7. Customization: footprint, height, access, cleanliness target, equipment interface and installation environment.
+8. Booth vs full cleanroom: explain scope and limitations.
+9. FAQ and Get a Quote.
+
+### Required evidence
+Show real booth configurations, frame/enclosure details and installation context. Do not label a general cleanroom room as a booth unless it is genuinely a localized booth product.
+
+### Exclusions
+Do not imply a booth is automatically equivalent to a full cleanroom facility. Do not present softwall and hardwall as mutually exclusive booth categories.
+
+## 9. Child-page specification: Modular Cleanroom Components
+
+### Page role
+A component and subsystem page for buyers seeking individual parts, replacement components or coordinated component packages. It is not a duplicate full turnkey cleanroom page.
+
+### Suggested SEO
+- H1: Modular Cleanroom Components
+- Title: Modular Cleanroom Components & Systems | GCC
+- Primary topic: Modular Cleanroom Components
+- Supporting topics: Cleanroom Wall Panels, Cleanroom Ceiling Systems, Cleanroom Doors, Cleanroom Windows, FFU and HEPA components where relevant.
+
+### Required content
+1. Hero: explain component supply and project coordination scope.
+2. Component categories: wall panels, ceiling systems, doors, windows, frames/profiles, FFU/HEPA and other verified products.
+3. Each category: purpose, available variants, key selection factors and link to its own detail page if one exists.
+4. Compatibility and interfaces: explain how components work together and what project information is needed to confirm compatibility.
+5. Customization: dimensions, materials, finishes, openings and project-specific requirements where supported.
+6. Supply scope: individual components, packages or project supply; distinguish standard products from made-to-order items.
+7. Technical documentation: available drawings, data sheets and installation information; do not imply documents exist if unavailable.
+8. FAQ and Get a Quote.
+
+### Required evidence
+Use actual product photographs, technical drawings, cross-sections and dimensional information. Confirm all specifications against current product documentation.
+
+### Exclusions
+Do not reproduce the full modular cleanroom overview. Do not publish a specification table assembled from unverified or incompatible product variants.
+
+## 10. Cross-page internal-link rules
+
+- Parent page links to all five child pages using descriptive anchor text.
+- Every child page links back to the parent page with a contextual link.
+- Prefabricated Cleanrooms links to Softwall and Hardwall pages when explaining that prefabrication can apply to different enclosure constructions.
+- Softwall and Hardwall pages link to Prefabricated Cleanrooms when factory prefabrication and site assembly are relevant.
+- Cleanroom Booths links to Softwall or Hardwall pages to explain construction options, and to Components for relevant parts.
+- Components links to the relevant system pages where components are used.
+- Link to industry/solution pages only where the application genuinely matches.
+- Avoid sitewide exact-match anchor repetition. Use natural, descriptive anchors.
+
+## 11. Shared content, SEO and evidence requirements
+
+Every page must have:
+- One clear search intent and one descriptive H1.
+- Unique title tag and meta description.
+- A concise, useful opening that states the product and GCC's actual scope.
+- Original page-specific content; no copy-and-replace templates.
+- Clear technical terminology and consistent naming.
+- Relevant images with descriptive alt text; no keyword stuffing.
+- A clear primary CTA: **Get a Quote**.
+- FAQ questions that address genuine purchase/design concerns.
+- Contextual internal links to related pages.
+- Accurate canonical, indexability and sitemap handling.
+- Review of existing URL history, GSC performance and redirects before URL changes.
+
+Evidence rules:
+- Never invent projects, clients, certifications, standards compliance, test results, product specifications or manufacturing processes.
+- Do not claim guaranteed ISO classification or environmental performance without project-specific design and test evidence.
+- Do not invent installation time savings, cost reductions or performance percentages.
+- Distinguish GCC-manufactured products from sourced or coordinated components.
+- AI-generated images may be used as conceptual illustrations, but must not be presented as actual GCC factory, product or project photographs.
+- Use project-specific qualification language where scope or performance depends on design.
+
+## 12. Implementation and acceptance checklist
+
+Before publishing or materially revising any page:
+1. Inventory the current live page, URL, canonical, title, H1, content and internal links.
+2. Review GSC clicks, impressions, queries, backlinks and index status for the existing URL.
+3. Confirm the page's unique intent against the parent and sibling pages.
+4. Verify product specifications and claims with current GCC source material.
+5. Prepare the page outline and content before editing WordPress.
+6. Add real or clearly labelled conceptual imagery.
+7. Add contextual internal links and a clear enquiry path.
+8. Check mobile layout, page speed, image weight and accessibility basics.
+9. Verify metadata, canonical, indexability, schema where appropriate and sitemap inclusion.
+10. Record the change in the operating log and retain a rollback path.
+
+A page is not accepted merely because it is published. It must have a distinct intent, accurate claims, useful evidence, functioning links and a clear conversion route.
