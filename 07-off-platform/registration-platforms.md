@@ -31,6 +31,7 @@ The primary conversion destination is the relevant page on gcccleanroom.com, wit
 | P2 | Alibaba.com | Evaluate a supplier storefront only if export lead generation is an active objective | Paid supplier memberships; regional pricing varies | Large international B2B sourcing marketplace |
 | P1 | Made-in-China.com | Register a supplier account, validate company data and publish the free supplier showroom if approved | Free account and free showroom are documented; Premium Member services are paid | Explicitly supports Chinese suppliers and provides a public company/product showcase |
 | P2 | INFAPORT | Claim or create the free START company listing for the China supplier profile; add accurate company and product details | Free START text-only listing; PRO/PREMIUM and add-on tools are paid | Explicit China supplier onboarding, international B2B directory and free public company card |
+| P2 | Innovation World | **Registered** — maintain the public supplier profile and verify its live URL | Free supplier listing; no paid upgrade recommended at this stage | Engineering / innovation audience and a dedicated cleanroom-equipment category; relevant topical company citation |
 | P2 | Global Sources | Evaluate supplier profile / exhibitor options for target markets | Commercial; confirm current programme | Established sourcing platform with supplier verification processes |
 | P2 | Europages | Create/claim a complete supplier profile if China-based supplier onboarding is accepted | Free/basic and paid options may vary; confirm | European B2B company discovery |
 | P3 | Thomasnet | Check eligibility for a non-US manufacturer profile before investing | North America-focused; promotional programmes are paid | Useful only if North American industrial buyer acquisition is a priority |
@@ -145,18 +146,30 @@ Priority is based on fit with GCC's business model and likely value as a credibl
 - Caution: INFAPORT is a newer international B2B platform. A free listing is worthwhile as a low-cost company citation, but its buyer traffic, editorial quality, lead volume and Google indexation have not been independently established. Do not purchase PRO/PREMIUM for SEO purposes alone.
 - After approval, record the public profile URL; verify that the website link is clickable, the profile is publicly accessible and indexed (if Google chooses to index it). Track referral visits and qualified enquiries before considering any paid upgrade.
 
-#### 3.13 Thomasnet
+#### 3.13 Innovation World
+- Website: https://innovation.world/
+- Supplier directory: https://innovation.world/suppliers/
+- Add supplier / company profile: https://innovation.world/add-supplier/supplier/
+- Relevant category: https://innovation.world/supplier/category/cleanroom-equipment-hepa-units-air-showers-and-esd-furniture/
+- Status: GCC Cleanroom has completed registration. Record the actual public supplier-profile URL in the operational tracker once confirmed; do not treat account creation as proof that the profile is approved or publicly indexed.
+- Platform fit: Innovation World has an engineering, product-development and industrial supplier focus, with a dedicated cleanroom equipment category. Existing China-based cleanroom / industrial supplier profiles indicate that Chinese companies are represented.
+- Listing model: the platform describes supplier listing as free. No paid upgrade is required for the basic company presence based on the reviewed onboarding information.
+- GCC profile positioning: “Modular Cleanroom Manufacturer + Cleanroom Construction Company”. Emphasize modular cleanroom systems, prefabricated cleanroom components, design coordination, construction and installation. Use only categories matching GCC's actual scope.
+- SEO / GEO verification: after the listing is approved, save the public profile URL; check that it is accessible without login, the GCC website link is clickable, and the profile is crawlable/indexed if search engines choose to index it. Do not claim dofollow status or ranking benefit without testing.
+- Decision: retain as a completed free registration and maintain the profile. Do not purchase promotion solely for backlink purposes.
+
+#### 3.14 Thomasnet
 - Supplier directory: https://www.thomasnet.com/suppliers
 - Action: Ask whether a Guangzhou-based manufacturer can claim or create a supplier profile and whether non-US supplier participation is available under current rules.
 - Thomasnet is strongly oriented to North American industrial sourcing and highlights US-based suppliers. GCC should not buy a paid programme until non-US eligibility, visibility and lead geography are confirmed.
 
-#### 3.14 Cleanroom Industry — Cleanroom Directory
+#### 3.15 Cleanroom Industry — Cleanroom Directory
 - Directory: https://cleanroomindustry.com/cleanroom-directory/
 - Action: Inspect current listing activity, recent updates, category availability, submission process and cost before submitting.
 - The directory is topically relevant to cleanroom supplies, services, design and construction, but the visible listing set appears small and some content is old. Treat as a low-cost niche citation opportunity only if it is still maintained.
 - Do not pay a material fee without evidence of current readership and useful listing placement.
 
-#### 3.15 IEST
+#### 3.16 IEST
 - Member directory: https://www.iest.org/Membership/IEST-Member-Directory
 - Action: Consider membership for professional networking, standards participation, training and technical community access. Do not join solely to obtain a directory backlink.
 - The IEST membership directory is an exclusive member benefit. Assess the membership value independently of SEO.
@@ -299,10 +312,13 @@ Platform eligibility, functions and listing models were checked against the foll
 - INFAPORT China supplier onboarding: https://infaport.com/en/for-suppliers/china
 - INFAPORT Chinese supplier page: https://infaport.com/zh/for-suppliers/china
 - INFAPORT company listing: https://infaport.com/en/for-companies
+- Innovation World supplier directory: https://innovation.world/suppliers/
+- Innovation World supplier registration: https://innovation.world/add-supplier/supplier/
+- Innovation World cleanroom equipment category: https://innovation.world/supplier/category/cleanroom-equipment-hepa-units-air-showers-and-esd-furniture/
 - Thomasnet supplier directory: https://www.thomasnet.com/suppliers
 - Cleanroom Industry directory: https://cleanroomindustry.com/cleanroom-directory/
 - IEST member directory: https://www.iest.org/Membership/IEST-Member-Directory
 
 ---
 
-**Governance note:** This document is a research-based candidate register. It does not mean GCC has registered, been approved, paid for, or been verified by any listed platform. Each platform's status must be updated only after the action is completed and evidenced.
+**Governance note:** This document is a research-based platform register. Registration, approval, payment and verification are separate states. Innovation World registration has been reported as completed by GCC; public approval and indexing still require separate confirmation. For all other platforms, update status only after the action is completed and evidenced.
