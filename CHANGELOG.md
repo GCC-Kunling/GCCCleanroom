@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-22
+- Added `07-off-platform/registration-platforms.md`: researched and prioritized business, industrial and cleanroom-industry platforms for GCC Cleanroom company registration and profile claiming.
+- Added official-source checks, eligibility and paid-listing cautions, a standard company profile data pack, and a registration QA workflow.
+- Updated README navigation to include the platform register.
+- The register is a candidate list only; it does not claim that GCC has registered, been approved, paid for or been verified by any platform.
+
 ## 2026-12-21 — V1.0 baseline
 - Established the GCC Cleanroom Website Constitution.
 - Documented brand positioning, SEO and GEO strategy.
