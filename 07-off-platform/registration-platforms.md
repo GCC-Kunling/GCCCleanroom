@@ -25,7 +25,7 @@ The primary conversion destination is the relevant page on gcccleanroom.com, wit
 | P1 | Google Business Profile | Check eligibility, then claim/create one accurate profile if eligible | Free; in-person customer contact required | Local entity validation and map visibility; not suitable for online-only businesses |
 | P1 | Bing Places for Business | Claim/create and verify the company listing if eligible | Free | Complements Google local presence and supports Bing discovery |
 | P1 | Cleanroom Technology — Companies Directory | Apply for a relevant Design & Build / cleanroom category listing | Listing terms/pricing to confirm with publisher | Highly relevant cleanroom-sector directory |
-| P1 | DirectIndustry | Request supplier/manufacturer onboarding and assess a focused product catalogue | Commercial subscription; obtain written quote | Industrial B2B audience and product discovery |
+| P1* | DirectIndustry | Submit an eligibility enquiry only after confirming GCC's manufacturer evidence and English export capability; assess a focused product catalogue | Commercial annual packages; no free listing confirmed in the official material reviewed; obtain written quote | Strong industrial B2B audience, but strict manufacturer screening and high entry cost |
 | P2 | Kompass Business Listing / Digital Marketing | Claim or correct the company record first; assess paid profile only after confirming China-region terms | Registration and Booster pricing vary by regional sales office; obtain China-specific written quote | International B2B directory plus optional visibility and prospecting products |
 | P2 | GlobalSpec / Engineering360 | Contact supplier listing team; assess category fit and lead package | Commercial listing/advertising; quote required | Engineering and technical buyer audience |
 | P2 | Alibaba.com | Evaluate a supplier storefront only if export lead generation is an active objective | Paid supplier memberships; regional pricing varies | Large international B2B sourcing marketplace |
@@ -36,7 +36,7 @@ The primary conversion destination is the relevant page on gcccleanroom.com, wit
 | P3 | Cleanroom Industry — Cleanroom Directory | Submit a basic company listing if the directory remains actively maintained | Listing terms and current activity to verify | Direct topical relevance, but directory depth/activity appears limited |
 | P3 | IEST | Consider corporate membership and member-directory presence only if technical networking justifies it | Membership required for directory access | Strong contamination-control / controlled-environment professional relevance |
 
-Priority is based on fit with GCC's business model and likely value as a credible company presence, not on a promise of traffic, leads or SEO ranking improvement.
+Priority is based on fit with GCC's business model and likely value as a credible company presence, not on a promise of traffic, leads or SEO ranking improvement. DirectIndustry is marked P1* because its topical fit is strong but eligibility and budget are gating conditions; it is not a first-wave paid registration.
 
 ## 3. Platform notes and official references
 
@@ -72,11 +72,17 @@ Priority is based on fit with GCC's business model and likely value as a credibl
 - Submit only services GCC actually provides. Do not select testing, certification or regulatory categories unless independently substantiated.
 
 #### 3.5 DirectIndustry
-- Supplier information: https://www.directindustry.com/exhibit_on_directindustry/subscription
-- Action: Request a supplier/manufacturer consultation and written package quotation. Ask about China supplier eligibility, product-category fit, lead delivery, language coverage, contract duration, renewal, cancellation and performance reporting.
-- Best catalogue candidates: modular cleanroom systems, prefabricated wall/ceiling panels, cleanroom doors and windows, cleanroom booths, FFU/HEPA terminal integration where supplied, and other verified components.
-- Use individual product pages with genuine specifications and original product images. Do not upload broad service claims as if they were catalogue products.
-- Do not purchase until the sales team confirms the audience and categories are relevant to cleanroom project buyers.
+- China supplier onboarding: https://www.directindustry-china.cn/exhibit_on_directindustry/subscription
+- Global supplier onboarding: https://www.directindustry.com/exhibit_on_directindustry/subscription
+- China business overview: https://business.virtual-expo.com/zh/our-marketplaces-zh/directindustry/
+- China 2026 price reference: https://business.virtual-expo.com/zh/pricelist-zh/directindustry-pricelist-2025/
+- Eligibility: the China onboarding page states that it accepts industrial manufacturers only, does not currently accept trading companies, and requires a good English website and an international trade team. The global page uses broader manufacturer/distributor wording; for a China-based applicant, follow the stricter China-specific screening statement unless the China team confirms otherwise in writing.
+- Action: Submit an eligibility enquiry, not a payment commitment. Ask the sales team to confirm in writing whether GCC's own modular cleanroom systems/components and documented manufacturing scope qualify. Clarify which legal entity will be listed and what evidence of manufacturing capacity is required.
+- Commercial model: the China 2026 price reference lists annual packages from RMB 49,968 to RMB 368,848, with separate paid advertising/add-on services. Treat these as published reference prices, not a binding GCC quotation; confirm tax, contract term, discounts, deliverables, renewal and cancellation directly.
+- No free basic company listing or guaranteed backlink was confirmed in the official material reviewed. The platform advertises enhanced web presence/SEO traffic, but that is a marketing claim, not evidence of a dofollow link, Google indexing or ranking gains.
+- Best catalogue candidates, if accepted: modular cleanroom systems, prefabricated wall/ceiling panels, cleanroom doors and windows, cleanroom booths, and other components GCC genuinely manufactures. For sourced/integrated FFU, HEPA or HVAC items, label the supply/integration role accurately rather than claiming GCC manufacture.
+- Use individual product pages with genuine specifications and original product images. Do not upload broad construction services as if they were catalogue products.
+- Decision: keep as a high-fit industry platform to qualify, but do not buy at this stage. If the platform classifies GCC as a trading company or cannot verify the manufacturing scope, do not proceed.
 
 ### P2 — Evaluate after P1
 
@@ -259,7 +265,10 @@ Platform eligibility, functions and listing models were checked against the foll
 - Google service-area business guidance: https://support.google.com/business/answer/9157481
 - Bing Places: https://www.bing.com/forbusiness/help/modernExperience
 - Cleanroom Technology directory: https://www.cleanroomtechnology.com/directory
-- DirectIndustry supplier subscription: https://www.directindustry.com/exhibit_on_directindustry/subscription
+- DirectIndustry China supplier onboarding and eligibility: https://www.directindustry-china.cn/exhibit_on_directindustry/subscription
+- DirectIndustry global supplier onboarding: https://www.directindustry.com/exhibit_on_directindustry/subscription
+- DirectIndustry China business overview: https://business.virtual-expo.com/zh/our-marketplaces-zh/directindustry/
+- DirectIndustry China 2026 price reference: https://business.virtual-expo.com/zh/pricelist-zh/directindustry-pricelist-2025/
 - Kompass solutions (global): https://www.solutions.kompass.com/\n- Kompass China regional solutions: https://cn.solutions.kompass.com/\n- Kompass B2B directory: https://www.kompass.com/
 - GlobalSpec: https://www.globalspec.com/aboutus
 - GlobalSpec supplier listing contact: https://www.globalspec.com/contactus
