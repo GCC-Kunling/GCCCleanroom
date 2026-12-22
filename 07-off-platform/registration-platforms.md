@@ -26,7 +26,7 @@ The primary conversion destination is the relevant page on gcccleanroom.com, wit
 | P1 | Bing Places for Business | Claim/create and verify the company listing if eligible | Free | Complements Google local presence and supports Bing discovery |
 | P1 | Cleanroom Technology — Companies Directory | Apply for a relevant Design & Build / cleanroom category listing | Listing terms/pricing to confirm with publisher | Highly relevant cleanroom-sector directory |
 | P1 | DirectIndustry | Request supplier/manufacturer onboarding and assess a focused product catalogue | Commercial subscription; obtain written quote | Industrial B2B audience and product discovery |
-| P2 | Kompass | Claim or create a verified company profile; correct activity classifications | Basic data may be accessible; enhanced products are commercial | International company and supplier directory, broad geographic reach |
+| P2 | Kompass Business Listing / Digital Marketing | Claim or correct the company record first; assess paid profile only after confirming China-region terms | Registration and Booster pricing vary by regional sales office; obtain China-specific written quote | International B2B directory plus optional visibility and prospecting products |
 | P2 | GlobalSpec / Engineering360 | Contact supplier listing team; assess category fit and lead package | Commercial listing/advertising; quote required | Engineering and technical buyer audience |
 | P2 | Alibaba.com | Evaluate a supplier storefront only if export lead generation is an active objective | Paid supplier memberships; regional pricing varies | Large international B2B sourcing marketplace |
 | P2 | Made-in-China.com | Verify current supplier onboarding, category fit and package cost | Commercial membership; obtain quote | China-based manufacturer discovery by overseas buyers |
@@ -260,7 +260,7 @@ Platform eligibility, functions and listing models were checked against the foll
 - Bing Places: https://www.bing.com/forbusiness/help/modernExperience
 - Cleanroom Technology directory: https://www.cleanroomtechnology.com/directory
 - DirectIndustry supplier subscription: https://www.directindustry.com/exhibit_on_directindustry/subscription
-- Kompass: https://www.kompass.com/businessplace/
+- Kompass solutions (global): https://www.solutions.kompass.com/\n- Kompass China regional solutions: https://cn.solutions.kompass.com/\n- Kompass B2B directory: https://www.kompass.com/
 - GlobalSpec: https://www.globalspec.com/aboutus
 - GlobalSpec supplier listing contact: https://www.globalspec.com/contactus
 - Alibaba.com seller pricing: https://seller.alibaba.com/pricing
