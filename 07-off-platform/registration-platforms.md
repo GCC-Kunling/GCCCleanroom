@@ -30,6 +30,7 @@ The primary conversion destination is the relevant page on gcccleanroom.com, wit
 | P2 | GlobalSpec / Engineering360 | Contact supplier listing team; assess category fit and lead package | Commercial listing/advertising; quote required | Engineering and technical buyer audience |
 | P2 | Alibaba.com | Evaluate a supplier storefront only if export lead generation is an active objective | Paid supplier memberships; regional pricing varies | Large international B2B sourcing marketplace |
 | P1 | Made-in-China.com | Register a supplier account, validate company data and publish the free supplier showroom if approved | Free account and free showroom are documented; Premium Member services are paid | Explicitly supports Chinese suppliers and provides a public company/product showcase |
+| P2 | INFAPORT | Claim or create the free START company listing for the China supplier profile; add accurate company and product details | Free START text-only listing; PRO/PREMIUM and add-on tools are paid | Explicit China supplier onboarding, international B2B directory and free public company card |
 | P2 | Global Sources | Evaluate supplier profile / exhibitor options for target markets | Commercial; confirm current programme | Established sourcing platform with supplier verification processes |
 | P2 | Europages | Create/claim a complete supplier profile if China-based supplier onboarding is accepted | Free/basic and paid options may vary; confirm | European B2B company discovery |
 | P3 | Thomasnet | Check eligibility for a non-US manufacturer profile before investing | North America-focused; promotional programmes are paid | Useful only if North American industrial buyer acquisition is a priority |
@@ -133,18 +134,29 @@ Priority is based on fit with GCC's business model and likely value as a credibl
 
 ### P3 — Conditional / monitor
 
-#### 3.12 Thomasnet
+#### 3.12 INFAPORT
+- China supplier page: https://infaport.com/en/for-suppliers/china
+- Chinese supplier page: https://infaport.com/zh/for-suppliers/china
+- Company listing information: https://infaport.com/en/for-companies
+- Action: Search the company name and registration number first. If a record already exists, request authority to manage it; otherwise create a supplier account and submit the free START listing for review.
+- China eligibility: INFAPORT has a dedicated China supplier onboarding page and explicitly describes Chinese manufacturers, exporters and trading companies as suppliers. Its China supplier directory is live and includes Chinese companies.
+- Free tier: START provides a free basic text-only directory listing with company name, business activity and public contact information. PRO and PREMIUM provide expanded marketing pages and tools at additional cost; these are not required for the basic listing.
+- GCC profile: use the accurate positioning “Modular Cleanroom Manufacturer + Cleanroom Construction Company”. List only genuine manufactured products and clearly identify sourced/integrated equipment. Add modular cleanroom systems and prefabricated cleanroom components as the main business/product focus where category options permit.
+- Caution: INFAPORT is a newer international B2B platform. A free listing is worthwhile as a low-cost company citation, but its buyer traffic, editorial quality, lead volume and Google indexation have not been independently established. Do not purchase PRO/PREMIUM for SEO purposes alone.
+- After approval, record the public profile URL; verify that the website link is clickable, the profile is publicly accessible and indexed (if Google chooses to index it). Track referral visits and qualified enquiries before considering any paid upgrade.
+
+#### 3.13 Thomasnet
 - Supplier directory: https://www.thomasnet.com/suppliers
 - Action: Ask whether a Guangzhou-based manufacturer can claim or create a supplier profile and whether non-US supplier participation is available under current rules.
 - Thomasnet is strongly oriented to North American industrial sourcing and highlights US-based suppliers. GCC should not buy a paid programme until non-US eligibility, visibility and lead geography are confirmed.
 
-#### 3.13 Cleanroom Industry — Cleanroom Directory
+#### 3.14 Cleanroom Industry — Cleanroom Directory
 - Directory: https://cleanroomindustry.com/cleanroom-directory/
 - Action: Inspect current listing activity, recent updates, category availability, submission process and cost before submitting.
 - The directory is topically relevant to cleanroom supplies, services, design and construction, but the visible listing set appears small and some content is old. Treat as a low-cost niche citation opportunity only if it is still maintained.
 - Do not pay a material fee without evidence of current readership and useful listing placement.
 
-#### 3.14 IEST
+#### 3.15 IEST
 - Member directory: https://www.iest.org/Membership/IEST-Member-Directory
 - Action: Consider membership for professional networking, standards participation, training and technical community access. Do not join solely to obtain a directory backlink.
 - The IEST membership directory is an exclusive member benefit. Assess the membership value independently of SEO.
@@ -284,6 +296,9 @@ Platform eligibility, functions and listing models were checked against the foll
 - Alibaba.com Verified Supplier: https://seller.alibaba.com/verified-supplier
 - Global Sources supplier verification: https://www.globalsources.com/corporate/en/source/
 - Europages supplier profile guidance: https://help.europages.com/en/supplier/company-profile-basic-information
+- INFAPORT China supplier onboarding: https://infaport.com/en/for-suppliers/china
+- INFAPORT Chinese supplier page: https://infaport.com/zh/for-suppliers/china
+- INFAPORT company listing: https://infaport.com/en/for-companies
 - Thomasnet supplier directory: https://www.thomasnet.com/suppliers
 - Cleanroom Industry directory: https://cleanroomindustry.com/cleanroom-directory/
 - IEST member directory: https://www.iest.org/Membership/IEST-Member-Directory
