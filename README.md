@@ -16,6 +16,7 @@ SEO and GEO must support this real business positioning, not redefine it.
 - [Page Architecture](04-pages/page-architecture.md)
 - [Technical SEO](05-technical/technical-seo.md)
 - [Operating Workflow](06-operations/operating-workflow.md)
+- [Business & Industry Platform Registration List](07-off-platform/registration-platforms.md)
 - [Changelog](CHANGELOG.md)
 
 Baseline V1.0 — 2026-12-21. Verify all company, project, certification, product and technical claims before publication.
