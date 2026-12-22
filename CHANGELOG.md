@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-22
+- Researched DirectIndustry's China-specific supplier eligibility and 2026 commercial price reference; documented the manufacturer-only screening, English-site/export-team requirements, indicative annual package range, and no-purchase recommendation pending written qualification.
 - Added `07-off-platform/registration-platforms.md`: researched and prioritized business, industrial and cleanroom-industry platforms for GCC Cleanroom company registration and profile claiming.
 - Added official-source checks, eligibility and paid-listing cautions, a standard company profile data pack, and a registration QA workflow.
 - Updated README navigation to include the platform register.
