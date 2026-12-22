@@ -109,9 +109,14 @@ Priority is based on fit with GCC's business model and likely value as a credibl
 
 #### 3.9 Made-in-China.com
 - Main site: https://www.made-in-china.com/
-- Action: Confirm current supplier application route, eligibility for the legal entity, industry category, package tiers, audit/verification requirements and annual cost directly with the platform.
-- Suitable in principle for a China-based manufacturer targeting overseas industrial buyers, but this register does not assume any free listing or confirmed acceptance.
-- Keep company facts and manufacturing claims consistent with business licence and actual factory scope.
+- Official supplier registration guide: https://service.made-in-china.com/help/beginner/spread-free/7092.htm
+- Official help centre / My Showroom information: https://www.made-in-china.com/help/main/
+- Premium Member terms: https://www.made-in-china.com/help/terms_chinasupplier/
+- Eligibility: the official supplier registration guide documents free supplier-account registration and SMS verification for mainland China, Hong Kong, Macao and Taiwan phone numbers. The platform's help centre describes My Showroom as a free service for Chinese suppliers; company and product information must pass verification before the showroom is created.
+- Action: Register the supplier account, complete company verification and publish the free My Showroom. Search for an existing GCC record first to avoid duplicates.
+- Distinguish the free supplier account/showroom from paid Premium Member services. Audited Supplier is a separate verification status and must not be claimed unless the relevant audit is completed and approved.
+- GCC catalogue candidates: Modular Cleanroom Systems; Prefabricated Cleanroom Panels; Cleanroom Ceiling Systems; Cleanroom Doors and Windows; Cleanroom Booths, plus other components GCC genuinely manufactures or supplies. Clearly distinguish GCC-manufactured products from sourced/integrated third-party equipment.
+- No official evidence reviewed guarantees a dofollow backlink, Google indexing or ranking improvement. After publication, check whether the company profile is public, whether the website field is clickable and whether Google indexes the profile. Do not purchase a Premium package solely for a backlink.
 
 #### 3.10 Global Sources
 - Supplier verification information: https://www.globalsources.com/corporate/en/source/
@@ -268,7 +273,10 @@ Platform eligibility, functions and listing models were checked against the foll
 - DirectIndustry China supplier onboarding and eligibility: https://www.directindustry-china.cn/exhibit_on_directindustry/subscription
 - DirectIndustry global supplier onboarding: https://www.directindustry.com/exhibit_on_directindustry/subscription
 - DirectIndustry China business overview: https://business.virtual-expo.com/zh/our-marketplaces-zh/directindustry/
-- DirectIndustry China 2026 price reference: https://business.virtual-expo.com/zh/pricelist-zh/directindustry-pricelist-2025/
+- DirectIndustry 2026 China price reference: https://business.virtual-expo.com/zh/pricelist-zh/directindustry-pricelist-2025/
+- Made-in-China supplier registration guide: https://service.made-in-china.com/help/beginner/spread-free/7092.htm
+- Made-in-China My Showroom / Help Centre: https://www.made-in-china.com/help/main/
+- Made-in-China Premium Member terms: https://www.made-in-china.com/help/terms_chinasupplier/
 - Kompass solutions (global): https://www.solutions.kompass.com/\n- Kompass China regional solutions: https://cn.solutions.kompass.com/\n- Kompass B2B directory: https://www.kompass.com/
 - GlobalSpec: https://www.globalspec.com/aboutus
 - GlobalSpec supplier listing contact: https://www.globalspec.com/contactus
