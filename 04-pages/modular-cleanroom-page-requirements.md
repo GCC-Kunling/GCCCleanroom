@@ -268,3 +268,81 @@ Before publishing or materially revising any page:
 10. Record the change in the operating log and retain a rollback path.
 
 A page is not accepted merely because it is published. It must have a distinct intent, accurate claims, useful evidence, functioning links and a clear conversion route.
+
+
+## 6.1 Confirmed GCC product facts and page-editing decisions (2026-12-23)
+
+The following points were confirmed by GCC and are the current factual baseline for revising the live Softwall Cleanrooms page:
+
+| Existing page statement/configuration | Confirmed fact | Required editorial action |
+|---|---|---|
+| Standard height up to 3 m | No approved standard maximum height has been confirmed. | Remove the fixed 3 m limit. Do not add another numeric limit without formal product documentation. |
+| ISO 6–8 walk-in | These classes may be considered project design targets, not universal product guarantees. | Retain only with project-specific qualification. Explain that achieved classification depends on design, filtration, airflow, operating conditions and appropriate testing. |
+| ISO 5 at booth scale | This claim belongs to the Cleanroom Booth page and requires actual supporting evidence. | Remove it from the Softwall page. Add it to the Cleanroom Booth page only after GCC provides a valid project/test basis. |
+| Powder-coated steel / aluminium frame | GCC provides the support frame for its softwall cleanroom offering. | State that GCC provides the modular support frame. Do not list specific frame materials unless confirmed by current product documentation. |
+| Anti-static PVC | Anti-static PVC is an optional curtain material. | Retain as an optional material configuration, not as the default for every project. |
+| FFU integrated LED | Lighting is provided by dedicated professional cleanroom flat-panel lights, separate from FFU units. | Replace this wording with FFU filtration units and professional cleanroom flat-panel lights as separate components. |
+
+Suggested English copy, subject to final technical review:
+
+**Frame system**  
+“GCC provides modular support frames for softwall cleanroom enclosures. The frame structure is configured according to the enclosure dimensions, layout and installation requirements.”
+
+**Curtain materials**  
+“PVC curtains are available in different configurations, with anti-static material offered as an option according to the application requirements.”
+
+**Ceiling and lighting**  
+“The ceiling configuration can integrate FFU filtration units and professional cleanroom flat-panel lights, arranged according to the room layout and lighting requirements.”
+
+**Cleanliness performance**  
+“Softwall cleanroom systems can be designed to target ISO Class 6–8 environments, depending on the project requirements, filtration configuration, airflow design and operating conditions. Final cleanliness performance should be verified through appropriate testing.”
+
+Do not infer or publish a fixed frame material, frame profile, maximum height, guaranteed ISO class, FFU coverage ratio or lighting specification from these confirmations. Request formal product data before adding such details.
+
+## 6.2 Live-page review and SEO revision direction
+
+Live page reviewed: https://gcccleanroom.com/modular-cleanroom/softwall-cleanrooms/
+
+The page already covers flexible enclosure construction, FFU/airflow, configurations, applications, limitations, a specification table, FAQs and enquiry prompts. Revision should improve factual accuracy, product evidence and commercial clarity rather than merely polishing prose.
+
+SEO direction:
+- Proposed title: Softwall Cleanroom Systems & Manufacturer | GCC Cleanroom
+- Proposed H1: Softwall Cleanroom Systems
+- Primary keyword: Softwall Cleanroom
+- Supporting topics: Softwall Cleanroom Systems, Softwall Cleanroom Manufacturer, Flexible Cleanroom Enclosure, PVC Curtain Cleanroom, FFU Softwall Cleanroom, and Softwall vs Hardwall Cleanroom.
+- Proposed meta description: Explore GCC softwall cleanroom systems with flexible PVC curtain enclosures, modular frames and FFU filtration options. Customized configurations for controlled production areas and process protection. Contact GCC for a project quotation.
+- Confirm the described PVC curtain, frame and FFU configurations against current GCC product information before publishing the meta description or related claims.
+
+Recommended page sequence:
+1. Hero — Softwall Cleanroom Systems.
+2. What Is a Softwall Cleanroom?
+3. System Components — PVC Curtains / Support Frames / FFU Filtration / Access and Sealing.
+4. Design and Configuration Options.
+5. Applications.
+6. Softwall vs Hardwall Cleanrooms.
+7. Manufacturing and Installation — only verified GCC scope.
+8. FAQ.
+9. Get a Softwall Cleanroom Quote.
+
+Claims requiring removal or qualification:
+- Remove “Standard height up to 3 m”.
+- Do not present ISO 6–8 as a general guaranteed outcome; describe it as a project-specific design target.
+- Remove ISO 5 at booth scale from this page; consider it on the Cleanroom Booth page only with evidence.
+- Avoid unsupported fixed installation times, “reconfigured in a day”, “no damage to host building”, or blanket statements about pharmaceutical Grade A/B suitability.
+- Explain material compatibility and cleaning limitations only where supported by curtain product documentation.
+- Do not derive an ISO class from FFU quantity or ceiling coverage alone.
+
+Commercial and evidence improvements:
+- Show GCC's confirmed supply of the modular support frame, optional anti-static PVC curtain material, FFU filtration units and dedicated cleanroom flat-panel lighting.
+- Prioritize real GCC product, frame connection, curtain, FFU, lighting and completed-installation photos. AI-generated visuals are conceptual only and must not be represented as actual GCC products, factory processes or completed projects.
+- Make Get a Quote the primary CTA.
+- Useful enquiry inputs include room dimensions, cleanliness target, application, enclosure, filtration, installation scope and project location.
+- Review GSC queries, clicks, impressions, position and backlinks before removing substantial existing content. Do not assert current rankings or traffic without data.
+
+Internal links to verify against live URLs:
+- /modular-cleanroom/ — Modular Cleanroom Systems.
+- /modular-cleanroom/hardwall-cleanrooms/ — Hardwall Cleanroom Systems.
+- /modular-cleanroom/prefabricated-cleanrooms/ — Prefabricated Cleanrooms.
+- /modular-cleanroom/clean-booth/ — candidate Cleanroom Booth URL; verify existing live URL.
+- /modular-cleanroom/modular-cleanroom-components/ — candidate Components URL; verify existing live URL.
+- /cleanroom-hvac-systems/ — verify before linking.
