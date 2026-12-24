@@ -346,3 +346,112 @@ Internal links to verify against live URLs:
 - /modular-cleanroom/clean-booth/ — candidate Cleanroom Booth URL; verify existing live URL.
 - /modular-cleanroom/modular-cleanroom-components/ — candidate Components URL; verify existing live URL.
 - /cleanroom-hvac-systems/ — verify before linking.
+
+
+## 7.1 Hardwall Cleanroom page — approved SEO targeting and keyword coverage (2026-12-24)
+
+Target live page: https://gcccleanroom.com/modular-cleanroom/hardwall-cleanrooms/
+
+### Page positioning
+
+Treat this URL as a commercial search landing page for buyers researching a **hardwall cleanroom manufacturer**, hardwall cleanroom systems and modular hardwall cleanrooms. The page must explain GCC's actual product/supply scope, rigid-panel enclosure configurations, system components, integration boundaries and project delivery.
+
+Keep the existing URL. Do not create separate pages for the keyword variants listed below. They share one closely related search intent and should be covered naturally by this landing page.
+
+The word “manufacturer” is a high-intent positioning term, but it must be supported by accurate evidence. Before publishing claims such as “GCC manufactures hardwall cleanroom panels”, “our factory”, in-house production processes or factory capacity, verify which products/components GCC actually manufactures in-house versus sources, coordinates or integrates through suppliers. If GCC's role is project supply/integration rather than direct panel manufacture, describe that scope transparently and adjust manufacturer wording in body copy accordingly. Do not invent factory images, machinery, production processes or manufacturing capacity.
+
+### Search Console keyword observations supplied by GCC
+
+The following query data was supplied for this page's keyword planning. Values are clicks and impressions respectively:
+
+| Query | Clicks | Impressions |
+|---|---:|---:|
+| hardwall cleanroom | 0 | 21 |
+| hardwall cleanrooms | 0 | 16 |
+| modular hardwall cleanrooms | 0 | 4 |
+| hard wall clean room | 0 | 2 |
+| modular hardwall cleanroom | 0 | 2 |
+| hardwall clean room | Not supplied | Not supplied |
+
+Do not infer missing metrics for “hardwall clean room”. These observations are a keyword-planning snapshot, not proof of current ranking position or future traffic. Recheck GSC after implementation and compare clicks, impressions, CTR, average position and query coverage over consistent date ranges.
+
+### Approved keyword hierarchy
+
+- **Primary keyword:** hardwall cleanroom manufacturer
+- **Core supporting terms:** hardwall cleanroom; hardwall cleanrooms; modular hardwall cleanrooms; modular hardwall cleanroom.
+- **Natural spelling/word-order variants:** hard wall clean room; hardwall clean room.
+- **Related topical language where useful:** hardwall cleanroom systems; hardwall cleanroom panels; rigid-panel cleanroom enclosure; cleanroom wall panels; custom hardwall cleanroom; hardwall vs softwall cleanroom.
+
+Use variants naturally in useful copy, headings, FAQs, image alt text where the image genuinely depicts the subject, and contextual internal links. Do not force every variant into every section, repeat singular/plural forms unnaturally, or create keyword-stuffed headings. One page should satisfy the shared intent.
+
+### Suggested SEO metadata
+
+- **SEO title:** Hardwall Cleanroom Manufacturer | Modular Hardwall Cleanrooms
+- **H1:** Hardwall Cleanroom Manufacturer
+- **Primary keyword:** hardwall cleanroom manufacturer
+- **Meta description:** “GCC Cleanroom provides modular hardwall cleanrooms and customized hardwall cleanroom systems for pharmaceutical, medical, laboratory and industrial applications. Explore rigid panel configurations, integrated equipment and project solutions.”
+
+The metadata is a proposed draft. Ensure the wording accurately reflects GCC's verified manufacturing, supply and project scope before publishing. Do not claim all listed industries or configurations are proven GCC project experience unless supporting evidence exists.
+
+### Recommended page structure
+
+1. **Hero — Hardwall Cleanroom Manufacturer:** state the hardwall product proposition, GCC's verified role and target applications. Use a relevant hardwall cleanroom image and a clear “Get a Quote” CTA. A secondary CTA may link to system components.
+2. **What Are Hardwall Cleanrooms?:** define rigid-panel enclosure construction and distinguish it from flexible PVC softwall enclosures.
+3. **Modular Hardwall Cleanroom Systems:** explain the complete system concept and how panels, support structure, doors/windows, ceiling and service interfaces are configured.
+4. **Hardwall Cleanroom Panels & Components:** cover panel construction, core, thickness, surface finish, joints and accessories only to the extent supported by current GCC product documentation.
+5. **Hardwall Cleanroom Manufacturing & Supply:** explain the verified in-house manufacturing, sourced supply, customization, coordination and integration scope. Clearly distinguish these activities; do not imply sourced components are GCC-manufactured.
+6. **Integrated Systems for Hardwall Cleanrooms:** explain FFU/HEPA, HVAC, return air, lighting, electrical and pressure-control interfaces as applicable. Distinguish equipment manufacture from supply, selection, coordination and integration.
+7. **Custom Design & Project Delivery:** explain project requirements, layout/design coordination, component selection, procurement/fabrication boundaries, installation and commissioning/testing only where included in GCC's actual scope.
+8. **Hardwall Cleanroom Applications:** present relevant pharmaceutical, medical-device, laboratory, semiconductor, electronics or other applications only where the solution is technically appropriate; avoid unsupported client/project implications.
+9. **Hardwall vs. Softwall Cleanrooms:** provide a concise comparison of rigid versus flexible enclosure construction, access, flexibility, sealing and project considerations. Do not claim hardwall always achieves a higher cleanliness class.
+10. **FAQ and Get a Quote:** answer genuine buyer questions and request dimensions, layout, application, cleanliness target, panel/material preferences, equipment interfaces, installation scope and project location.
+
+### Suggested heading language
+
+Use headings that match the actual content, for example:
+- What Are Hardwall Cleanrooms?
+- Modular Hardwall Cleanroom Systems
+- Hardwall Cleanroom Panels and Components
+- Hardwall Cleanroom Manufacturing and Supply
+- Integrated Systems for Hardwall Cleanrooms
+- Custom Hardwall Cleanroom Design and Project Delivery
+- Hardwall vs. Softwall Cleanrooms
+- Frequently Asked Questions About Hardwall Cleanrooms
+
+Do not use “manufacturing” as a heading to imply a factory process that GCC does not perform.
+
+### Technical accuracy and evidence rules
+
+- Confirm actual wall-panel types, core materials, thicknesses, surface finishes, frame/profile materials, joint details, doors, windows, ceiling systems and accessories before publishing specifications.
+- Do not carry forward unverified claims from the current page such as a standard 50 mm panel, 75/100 mm options, a complete list of EPS/PU/rockwool/gypsum/honeycomb cores, HPL/steel/stainless/PVDF finishes, walkable ceiling capacity or washdown/chemical-resistance guarantees unless current GCC product documents substantiate them.
+- Do not present ISO 5–8 or EU GMP Grade B/C as a guaranteed property of a hardwall panel or enclosure. Classification and regulatory suitability depend on the complete facility design, installed systems, operating conditions, procedures and appropriate verification.
+- Do not claim panel construction alone guarantees pressure control, particle levels, air-change rates, energy savings or cleaning performance.
+- Describe HEPA integrity testing, particle testing, balancing, commissioning and validation only where GCC's actual contractual scope and qualified parties are clear. Do not imply GCC is an independent certification body.
+- Distinguish GCC-manufactured items from third-party products and coordinated systems.
+- Use real GCC factory, panel, component and project photographs as evidence where available. AI-generated visuals may support layout concepts but must not be represented as actual GCC products, factory processes or completed projects. Use the original GCC logo asset; do not ask image models to redraw or approximate the logo.
+
+### Internal links and page boundaries
+
+- Link to /modular-cleanroom/ for the parent Modular Cleanroom category.
+- Link to /modular-cleanroom/softwall-cleanrooms/ using natural anchors such as “Softwall Cleanroom Systems” when comparing enclosure types.
+- Link to /modular-cleanroom/prefabricated-cleanrooms/ when discussing factory prefabrication and site assembly; do not make prefabrication the main intent of this page.
+- Link to the verified live Cleanroom Booth page only where localized booth configurations are relevant.
+- Link to the verified live Modular Cleanroom Components page for component-level supply.
+- Link to HVAC/system pages only after verifying their live URLs.
+- Keep the Hardwall page focused on rigid-panel enclosure systems and the manufacturer/supplier search intent. Avoid duplicating the parent overview, the prefabrication method page or the booth application page.
+
+### Acceptance checks
+
+Before editing and before publishing:
+1. Recheck the current live page, URL, canonical, title, H1, indexability and existing internal links.
+2. Export GSC query/page data for the URL, including a recent 3-month view and a longer 16-month view where available; preserve useful existing search coverage.
+3. Verify existing backlinks and URL history; retain the current URL.
+4. Confirm GCC's exact in-house manufacturing versus sourced supply and integration scope.
+5. Verify all panel, material, structural, cleaning and performance claims against current product documentation.
+6. Implement the keyword hierarchy without keyword stuffing or creating duplicate pages for spelling variants.
+7. Use original GCC logo assets and clearly distinguish conceptual AI imagery from real factory/product/project evidence.
+8. Make “Get a Quote” the primary CTA and use the approved public contact email jim@gzkunling.com where an email address is displayed.
+9. Check mobile layout, image loading/alt text, internal links, metadata, canonical, sitemap and indexability after publishing.
+10. Record the published change and retain a rollback path.
+
+A successful page is not one that repeats “hardwall cleanroom manufacturer” frequently. It is one that satisfies the buyer's search intent with clear product information, verified manufacturing/supply evidence, useful configuration guidance and a credible enquiry path.
